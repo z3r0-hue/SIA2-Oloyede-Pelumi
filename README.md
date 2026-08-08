@@ -1,16 +1,10 @@
-# Systems Integration Architecture 2
+## About Me
 
-## Student Information
-Name: Oloyede Pelumi Boluwatife
-Course: Bachelor of Science in Information Technolgy
-Section: 4A
+Hello! My name is Pelumi Oloyede. I am a developer passionate about building clean and efficient software solutions.
 
-## Learning Goals
-1. Master Core Architecture Patterns
-2. Gain Hands-on API & Middleware Integration Experience
-3. Understanding Cloud-Native & Orchestration Infrastructure
+### My Skills
+Programming Languages**: Python, JavaScript, HTML/CSS, React
+Technologies Used**: Git, VS Code, Node.js
 
-## Technolgies i want to learn
-1. API Protocols & Middleware
-2. Containerization & Cloud Orchestration
-3. Security & Identity Frameworks
+### Career Goals
+To be a successful and well established Ethical Hacker, at least for now.
